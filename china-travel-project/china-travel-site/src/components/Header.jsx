@@ -19,7 +19,7 @@ export default function Header({ page, onNavigate }) {
               CHINA TRAVEL
             </span>
             <span className="block text-[9px] tracking-[.12em] text-muted">
-              ПУТЕШЕСТВИЯ С ХАРАКТЕРОМ
+              УЧЕБНЫЙ ПРОЕКТ · ВСЕ ДАННЫЕ ДЕМОНСТРАТИВНЫЕ
             </span>
           </span>
         </button>
